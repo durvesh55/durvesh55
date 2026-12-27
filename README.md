@@ -31,7 +31,7 @@
 
 I'm a final-year Computer Engineering student working where **backend engineering meets cybersecurity**. I build authenticated, database-backed REST APIs and AI-driven applications, and as a SOC analyst and penetration tester I know how they get attacked, so I design them to hold up.
 
-IEx - Intern at **SOC Analyst Intern at The Root Access Network (T.R.A.N.)** and open to **Backend Engineer, Security Engineer and SOC / Security Analyst** roles.
+Ex - Intern at **SOC Analyst Intern at The Root Access Network (T.R.A.N.)** and open to **Backend Engineer, Security Engineer and SOC / Security Analyst** roles.
 
 <br/>
 
